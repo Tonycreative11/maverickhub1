@@ -7,7 +7,7 @@ Originals stay untouched in `../ALL ASSETS/`. This folder holds web versions onl
 
 ---
 
-## 1. Films (15)
+## 1. Films (26)
 
 | File | Project | Format | Length |
 | --- | --- | --- | --- |
@@ -27,6 +27,17 @@ Originals stay untouched in `../ALL ASSETS/`. This folder holds web versions onl
 | `assets/video/privacy-film.mp4` | Privacy Film | 9:16 | 00:19 |
 | `assets/video/name-in-lights.mp4` | Name in Lights | 9:16 | 00:10 |
 | `assets/video/scentor-aura.mp4` | Scentor Aura | 9:16 | 02:00 |
+| `assets/video/zalson.mp4` | Zalson | 9:16 | 00:18 |
+| `assets/video/danube-properties.mp4` | Danube Properties | 9:16 | 00:20 |
+| `assets/video/valentino.mp4` | Valentino | 9:16 | 00:16 |
+| `assets/video/point-of-view.mp4` | Point of View | 9:16 | 00:11 |
+| `assets/video/green-bag.mp4` | Green Bag | 9:16 | 00:12 |
+| `assets/video/mone.mp4` | Mone | 9:16 | 00:11 |
+| `assets/video/pusy.mp4` | Pusy | 9:16 | 00:14 |
+| `assets/video/jessli.mp4` | Jessli | 9:16 | 00:21 |
+| `assets/video/mosk.mp4` | MosK | 9:16 | 00:19 |
+| `assets/video/woven.mp4` | Woven | 9:16 | 00:15 |
+| `assets/video/bracelets.mp4` | Bracelets | 9:16 | 00:16 |
 
 Every project page plays its own file with native controls — click to play, no autoplay,
 no cookies. Vertical films are rendered in a 9:16 player so they are not cropped.
@@ -75,6 +86,17 @@ or scope — those are deliberately diptychs, not crops.
 | `p13.jpg` | Privacy Film | diptych: tinted panel, the presenter |
 | `p14.jpg` | Name in Lights | diptych: ribbon on the box, the family by the tree |
 | `p15.jpg` | Scentor Aura | diptych: the jar, the street hand-over |
+| `p16.jpg` | Zalson | diptych: the alley chase, the pendant |
+| `p17.jpg` | Danube Properties | diptych: the spill, the pavement |
+| `p18.jpg` | Valentino | diptych: the jacket, the tie |
+| `p19.jpg` | Point of View | diptych: the reach, the hand-off |
+| `p20.jpg` | Green Bag | diptych: the bag on the seat, the carrier |
+| `p21.jpg` | Mone | diptych: the stride, the bag on the pavement |
+| `p22.jpg` | Pusy | diptych: the bottle on stone, the hand |
+| `p23.jpg` | Jessli | diptych: the ear, the gift bag |
+| `p24.jpg` | MosK | diptych: the bottle, the face |
+| `p25.jpg` | Woven | diptych: the crane lift, the print |
+| `p26.jpg` | Bracelets | diptych: the colonnade, the wrist |
 
 Case-study stills: `s01`–`s03` Stake Poker (table, app, the read), `s04`–`s06` Watchers,
 `s07`–`s09` Hermanos Tacos. `process.jpg` (1920 × 1080) is the pipeline band frame —
@@ -111,7 +133,9 @@ result. Edit the JSON and run `python3 tools/build.py`.
 
 ## 6. The concept label
 
-Ten films are brand studies made on spec (Midea, Pandora, Rhode, Alo, Kayali, ESCATO,
-Moni Blat, Privacy Film, Name in Lights, Scentor Aura). The site labels them **Concept** and the copy says "not commissioned".
+Twenty-one films are brand studies made on spec (Midea, Pandora, Rhode, Alo, Kayali,
+ESCATO, Moni Blat, Privacy Film, Name in Lights, Scentor Aura, Zalson, Danube
+Properties, Valentino, Point of View, Green Bag, Mone, Pusy, Jessli, MosK, Woven,
+Bracelets). The site labels them **Concept** and the copy says "not commissioned".
 If any of those were paid work, change its `status` to `Client` and its `client` to the
 brand name — the labels and the Work index counts update on rebuild.

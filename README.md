@@ -10,10 +10,10 @@ no third-party player.
 
 - **Home** — hero, three flagship rows, scrubbed manifesto, three-stage pipeline,
   flagship study, the range rail, studio block, close.
-- **Work** — 15 films with category filters and hover loops.
+- **Work** — 26 films with category filters and hover loops.
 - **Project pages** — 3 deep case studies (Stake Poker, Watchers, Hermanos Tacos; Stake
   carries its two finished vertical cuts on one page),
-  1 original narrative with a note (Main AI), 1 original short, 10 concept films.
+  1 original narrative with a note (Main AI), 1 original short, 21 concept films.
 - **About** and a **project-brief form**.
 - All films play locally from `assets/video/` with native controls. Vertical work gets
   a 9:16 player so nothing is cropped.
@@ -38,13 +38,13 @@ Output (committed, ready to deploy):
 
 ```
 index.html · work.html · about.html · contact.html
-work/stake-poker.html · work/watchers.html · work/hermanos-tacos.html · … (15)
+work/stake-poker.html · work/watchers.html · work/hermanos-tacos.html · … (26)
 ```
 
 Content:
 
 - `content/site.json` — name, email, city, founder, availability, social, form endpoint.
-- `content/projects.json` — the 15 films: copy, brief, format, status, film path (`films`
+- `content/projects.json` — the 26 films: copy, brief, format, status, film path (`films`
   for projects with more than one film),
   sections, stills, credits.
 - `tools/build.py` — templates plus the copy that appears once (home, About, Contact).
@@ -54,7 +54,7 @@ Content:
 ```
 maverickhub/
 ├── index.html · work.html · about.html · contact.html
-├── work/                     15 project pages
+├── work/                     26 project pages
 ├── content/
 │   ├── site.json
 │   └── projects.json
@@ -63,8 +63,8 @@ maverickhub/
 │   ├── css/main.css           design system + components
 │   ├── js/site.js             header, reveals, manifesto, rail, filters, loops, form
 │   ├── fonts/                 Instrument Serif, Geist, Geist Mono (self-hosted woff2)
-│   ├── img/                   hero, portrait, p01–p15, s01–s09, v-* posters, grain, favicon
-│   └── video/                 15 films + 15 hover loops
+│   ├── img/                   hero, portrait, p01–p26, s01–s09, v-* posters, grain, favicon
+│   └── video/                 26 films + 26 hover loops
 ├── ASSETS.md                  every slot, every spec, how to replace
 └── README.md
 ```
@@ -103,7 +103,7 @@ both paths. No key is stored in the page.
 Upload the folder to any static host (Netlify, Cloudflare Pages, GitHub Pages, S3).
 No build step on the host.
 
-**Bandwidth note:** the films total about 81 MB and only load when someone presses
+**Bandwidth note:** the films total about 119 MB and only load when someone presses
 play, but static hosts usually measure video bytes. If you expect traffic, put
 `assets/video/` behind a CDN or move the films to Vimeo and set `vimeo` instead of
 `film` per project — the template still supports that path.
@@ -116,7 +116,7 @@ Filenames are not hashed, so purge the CDN when you replace media in place.
 - Replace `maverickplushub@gmail.com` and set `city` in `content/site.json`.
   Credits inherit `[YOUR NAME]` from the content file — edit them there, not in the HTML.
 - Point the social links somewhere, or remove them.
-- Confirm the **Concept** labels: ten brand films are marked as spec work. If any were
+- Confirm the **Concept** labels: twenty-one brand films are marked as spec work. If any were
   commissioned, change `status`/`client` in `content/projects.json`.
 - Set the form endpoint and send yourself a test brief.
 - Add `"url"` to `site.json` so canonical and share tags are absolute.

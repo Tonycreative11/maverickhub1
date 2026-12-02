@@ -1059,5 +1059,742 @@
    }
   ],
   "poster": "v-scentor-aura.jpg"
+ },
+ {
+  "slug": "zalson",
+  "no": "16",
+  "title": "Zalson",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:18",
+  "client": "Zalson — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p16",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A heist opener for a jewellery house, cut to a single green stone.",
+  "brief": "A jewellery concept built as a heist: a break-in, a chase, and one green stone that was the point all along.",
+  "summary": "An eighteen-second jewellery concept that opens like a burglary and closes on an emerald pendant.",
+  "film": "assets/video/zalson.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Steal the stone, not the scene",
+    "paras": [
+     "The first seconds are pure genre — a figure through a window, a roof, a child watching from a doorway. Then the film cuts to the pendant on black, which is the reframe the whole piece is built around.",
+     "It is shot vertical and cut fast, because the reveal has to land inside the first scroll rather than after a logo."
+    ]
+   }
+  ],
+  "quote": "Open like a crime film. Close on the product.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Zalson — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:18"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-zalson.jpg"
+ },
+ {
+  "slug": "danube-properties",
+  "no": "17",
+  "title": "Danube Properties",
+  "category": "Campaign",
+  "year": "2026",
+  "runtime": "00:20",
+  "client": "Danube Properties — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p17",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A property launch that puts the brand on the cup, not the skyline.",
+  "brief": "A property launch spot that sells the coffee cup before it sells the tower.",
+  "summary": "A twenty-second property concept: a launch film that behaves like a lifestyle ad until the cup does the talking.",
+  "film": "assets/video/danube-properties.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Sell the morning, hold the tower",
+    "paras": [
+     "A woman walks a city street with a brochure and a takeaway cup, skyline behind her, the brand line printed where a viewer actually looks. The film then tips the street — papers in the air, coffee mid-spill — so a launch announcement gets a physical gag instead of a render.",
+     "The building arrives late and briefly. The product here is the city morning; the tower is only the address."
+    ]
+   }
+  ],
+  "quote": "Nobody watches a render. Everybody watches a spill.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Danube Properties — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:20"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-danube-properties.jpg"
+ },
+ {
+  "slug": "valentino",
+  "no": "18",
+  "title": "Valentino",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:16",
+  "client": "Valentino — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p18",
+  "depth": "light",
+  "format": "9:16",
+  "card": "Oversized suiting, a pink tie, and a colonnade for a runway.",
+  "brief": "A tailoring concept for a fashion house: oversized suiting, a pink tie, and a street that will not behave.",
+  "summary": "A sixteen-second tailoring concept — oversized jacket, pink tie, coffee, and a marble colonnade used as a runway.",
+  "film": "assets/video/valentino.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "The suit does the acting",
+    "paras": [
+     "One jacket, one tie, one shirt. The direction treats the clothes as the performance — a bitten lip, a hair flick, a lean against stone — and keeps the camera at waist height so the tailoring reads before the face does.",
+     "Hard sun, no fill, one saturated pink against pale stone. The grade is warm because the location already was."
+    ]
+   }
+  ],
+  "quote": "If the tailoring is the story, keep the camera low.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Valentino — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:16"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-valentino.jpg"
+ },
+ {
+  "slug": "point-of-view",
+  "no": "19",
+  "title": "Point of View",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:11",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p19",
+  "depth": "light",
+  "format": "9:16",
+  "card": "First person, one bag, and a hand that gets caught.",
+  "brief": "A first-person bag concept: the camera is a hand, and the hand wants the bag.",
+  "summary": "An eleven-second first-person concept in which the camera plays a stranger reaching for a stranger's bag.",
+  "film": "assets/video/point-of-view.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Shoot from inside the reach",
+    "paras": [
+     "The whole film is a point of view: a hand enters frame, a shoulder turns, a bag is pulled away and then handed over. It is a format test more than a story — can a bag ad hold attention with no face, no logo beat and no voice?",
+     "Every cut stays on the hands, because that is where the wanting is. The camera is the character, and it is never seen."
+    ]
+   }
+  ],
+  "quote": "In a POV ad, the hand is the character.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:11"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-point-of-view.jpg"
+ },
+ {
+  "slug": "green-bag",
+  "no": "20",
+  "title": "Green Bag",
+  "category": "Product",
+  "year": "2026",
+  "runtime": "00:12",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p20",
+  "depth": "light",
+  "format": "9:16",
+  "card": "One green bag, one car, and the light doing the work.",
+  "brief": "A shopping-bag concept shot entirely from inside a car: the bag arrives before the person does.",
+  "summary": "A twelve-second product concept that stages a shopping bag in a car, in daylight, with almost no copy.",
+  "film": "assets/video/green-bag.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "The back seat is the set",
+    "paras": [
+     "Shot from the rear seats looking forward, so the bag sits in frame before anyone is in the car — then it is carried in, then the boot closes on it. Green against black leather is the entire colour plan.",
+     "No voiceover. The sound is doors, paper and street, which is all a bag needs to sound like it is worth carrying."
+    ]
+   }
+  ],
+  "quote": "Stage the product where it actually ends up.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:12"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-green-bag.jpg"
+ },
+ {
+  "slug": "mone",
+  "no": "21",
+  "title": "Mone",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:11",
+  "client": "Mone — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p21",
+  "depth": "light",
+  "format": "9:16",
+  "card": "One bag, one stride, and a brand that reads at walking speed.",
+  "brief": "A street-wear concept for a shopping bag that becomes the outfit's only prop.",
+  "summary": "An eleven-second concept: a shopper, a white Mone bag, and a street corner that acts as the set.",
+  "film": "assets/video/mone.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Walk it, do not present it",
+    "paras": [
+     "The film follows a woman crossing a street with the bag at her side, then drops to the pavement as she sets it down and picks it back up. The bag is never held up to camera — it is carried, which is the only way a paper bag looks expensive.",
+     "Black tailoring against a green street keeps the white bag the brightest thing in frame at any size."
+    ]
+   }
+  ],
+  "quote": "A shopping bag is a prop, not a product shot.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Mone — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:11"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-mone.jpg"
+ },
+ {
+  "slug": "pusy",
+  "no": "22",
+  "title": "Pusy",
+  "category": "Beauty",
+  "year": "2026",
+  "runtime": "00:14",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p22",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A green bottle, a stranger's hand, and one long look.",
+  "brief": "A fragrance concept built on a single green bottle and a hand that keeps finding it.",
+  "summary": "A fourteen-second concept for a green fragrance bottle — dropped, picked up, held out, and finally understood.",
+  "film": "assets/video/pusy.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "The bottle changes hands",
+    "paras": [
+     "The film runs as a chain of small encounters: the bottle on the pavement, a stranger stopping, a woman in white trousers turning back for it. Amber glass and green lacquer against stone is the whole palette.",
+     "The camera stays at hip height, so the product is always the size it would be in life rather than the size advertising usually gives it."
+    ]
+   }
+  ],
+  "quote": "Let the bottle be found, not presented.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:14"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-pusy.jpg"
+ },
+ {
+  "slug": "jessli",
+  "no": "23",
+  "title": "Jessli",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:21",
+  "client": "Jessli — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p23",
+  "depth": "light",
+  "format": "9:16",
+  "card": "Gold hoops in low sun, and a gift bag that stays shut.",
+  "brief": "An accessories concept where the earrings are the only thing in focus.",
+  "summary": "A twenty-one-second accessories concept: gold hoops, a late-afternoon walk, and a gift bag that is never opened.",
+  "film": "assets/video/jessli.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Close on the metal",
+    "paras": [
+     "The film alternates between full-length frames and macro — an ear, a necklace, a hand on a cuff — so the jewellery is established in context and then inspected.",
+     "The unopened pink bag at the end is the only narrative beat: the gift is implied rather than shown, which is cheaper and better than a reveal."
+    ]
+   }
+  ],
+  "quote": "Show it worn, then show it close.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Jessli — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:21"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-jessli.jpg"
+ },
+ {
+  "slug": "mosk",
+  "no": "24",
+  "title": "MosK",
+  "category": "Beauty",
+  "year": "2026",
+  "runtime": "00:19",
+  "client": "MosK — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p24",
+  "depth": "light",
+  "format": "9:16",
+  "card": "One man, one hard light, one bottle held to the lens.",
+  "brief": "A fragrance concept shot in a black studio: one man, one bottle, one light.",
+  "summary": "A nineteen-second fragrance concept — a single hard key light, a black studio, and a bottle handed to the lens.",
+  "film": "assets/video/mosk.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Black studio, one source",
+    "paras": [
+     "The set is a void, so the only information in frame is the bottle and the face. The product is offered to the camera three times and never set down, which turns a still life into a gesture.",
+     "Sound is low and dry; the grade keeps skin warm against the black so the figure never dissolves into it."
+    ]
+   }
+  ],
+  "quote": "In a void, the bottle is the set.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "MosK — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:19"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-mosk.jpg"
+ },
+ {
+  "slug": "woven",
+  "no": "25",
+  "title": "Woven",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:15",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p25",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A tote on a crane hook, and a stranger taking the picture.",
+  "brief": "A bag concept with a crane in it: a leopard-print tote lifted above a street while a stranger photographs it.",
+  "summary": "A fifteen-second bag concept — a leopard-print tote hoisted by a crane over a street, then shot clean on white.",
+  "film": "assets/video/woven.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Scale is the gag",
+    "paras": [
+     "The film opens on a woman holding a leopard-print tote above her head on a city street, then hands it to a crane hook and lets the street watch it rise. A passer-by stops to photograph it, which is the point: the bag is treated like public sculpture.",
+     "Then it cuts to white studio frames of the same object, charms and all, where the print and the hardware can be read. Street to catalogue in one cut."
+    ]
+   }
+  ],
+  "quote": "If the bag is absurdly big, shoot it like it is.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:15"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-woven.jpg"
+ },
+ {
+  "slug": "bracelets",
+  "no": "26",
+  "title": "Bracelets",
+  "category": "Fashion",
+  "year": "2026",
+  "runtime": "00:16",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p26",
+  "depth": "light",
+  "format": "9:16",
+  "card": "Two people, one colonnade, and a wrist of gold.",
+  "brief": "A bracelet concept staged on a colonnade: two people pass, one wrist is caught.",
+  "summary": "A sixteen-second concept in which a colonnade, a white dress and a passing stranger frame a stack of bracelets.",
+  "film": "assets/video/bracelets.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "Catch the wrist mid-stride",
+    "paras": [
+     "The camera holds one long, flat composition and lets two figures cross it, so the bracelets are seen in movement before they are seen in close-up.",
+     "Daylight bounces off the stone; there is no fill and no flash. The last frame is a wrist at rest, which is where jewellery actually lives."
+    ]
+   }
+  ],
+  "quote": "Jewellery is at its best in motion, not on a stand.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:16"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-bracelets.jpg"
  }
 ]
