@@ -7,7 +7,7 @@ Originals stay untouched in `../ALL ASSETS/`. This folder holds web versions onl
 
 ---
 
-## 1. Films (12)
+## 1. Films (15)
 
 | File | Project | Format | Length |
 | --- | --- | --- | --- |
@@ -24,6 +24,9 @@ Originals stay untouched in `../ALL ASSETS/`. This folder holds web versions onl
 | `assets/video/escato.mp4` | ESCATO | 9:16 | 00:15 |
 | `assets/video/moni-blat.mp4` | Moni Blat | 16:9 | 00:10 |
 | `assets/video/final-2.mp4` | Final 2 | 16:9 | 00:23 |
+| `assets/video/privacy-film.mp4` | Privacy Film | 9:16 | 00:19 |
+| `assets/video/name-in-lights.mp4` | Name in Lights | 9:16 | 00:10 |
+| `assets/video/scentor-aura.mp4` | Scentor Aura | 9:16 | 02:00 |
 
 Every project page plays its own file with native controls — click to play, no autoplay,
 no cookies. Vertical films are rendered in a 9:16 player so they are not cropped.
@@ -69,6 +72,9 @@ or scope — those are deliberately diptychs, not crops.
 | `p10.jpg` | ESCATO | can, two frames |
 | `p11.jpg` | Moni Blat | bag on the back seat |
 | `p12.jpg` | Final 2 | dog in the field |
+| `p13.jpg` | Privacy Film | diptych: tinted panel, the presenter |
+| `p14.jpg` | Name in Lights | diptych: ribbon on the box, the family by the tree |
+| `p15.jpg` | Scentor Aura | diptych: the jar, the street hand-over |
 
 Case-study stills: `s01`–`s03` Stake Poker (table, app, the read), `s04`–`s06` Watchers,
 `s07`–`s09` Hermanos Tacos. `process.jpg` (1920 × 1080) is the pipeline band frame —
@@ -105,7 +111,7 @@ result. Edit the JSON and run `python3 tools/build.py`.
 
 ## 6. The concept label
 
-Seven films are brand studies made on spec (Midea, Pandora, Rhode, Alo, Kayali, ESCATO,
-Moni Blat). The site labels them **Concept** and the copy says "not commissioned".
+Ten films are brand studies made on spec (Midea, Pandora, Rhode, Alo, Kayali, ESCATO,
+Moni Blat, Privacy Film, Name in Lights, Scentor Aura). The site labels them **Concept** and the copy says "not commissioned".
 If any of those were paid work, change its `status` to `Client` and its `client` to the
 brand name — the labels and the Work index counts update on rebuild.

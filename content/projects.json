@@ -842,5 +842,222 @@
     "value": "00:23"
    }
   ]
+ },
+ {
+  "slug": "privacy-film",
+  "no": "13",
+  "title": "Privacy Film",
+  "category": "Product",
+  "year": "2026",
+  "runtime": "00:19",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p13",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A window-tint demo that sells the after frame, not the film.",
+  "brief": "A vertical study for a window-tint service: prove the difference in nineteen seconds, with the product almost invisible.",
+  "summary": "A nineteen-second vertical study for window tint, built on the only argument the category has — the before frame and the after frame.",
+  "film": "assets/video/privacy-film.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "The difference is the product",
+    "paras": [
+     "Window tint is sold on a single comparison, so the film is built as a demonstration rather than a story: the door, the roll of film, the squeegee, and then the same panel with the street shut out of it.",
+     "The presenter carries everything else. Each claim is spoken to camera and captioned, because the piece is designed to be watched with the sound off and a thumb already moving."
+    ]
+   },
+   {
+    "label": "02 — Direction",
+    "head": "The bay is the lighting rig",
+    "paras": [
+     "The workshop came with a ceiling of hexagonal LED panels — a harder, more graphic key than anything that could have been brought in. The camera sits at chest height so those reflections land on the glass and do the selling.",
+     "The tint is shot as texture: the film going down, the water beneath it, the squeegee pulling it flat. That is the only moment in the format where the product is visible at all."
+    ]
+   }
+  ],
+  "quote": "There is no product shot in this category. There is only before and after.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:19"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-privacy-film.jpg"
+ },
+ {
+  "slug": "name-in-lights",
+  "no": "14",
+  "title": "Name in Lights",
+  "category": "Campaign",
+  "year": "2026",
+  "runtime": "00:10",
+  "client": "Concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p14",
+  "depth": "light",
+  "format": "9:16",
+  "card": "A ten-second gifting spot where the box already knows the name.",
+  "brief": "A holiday gifting concept: personalisation you can see before the paper comes off.",
+  "summary": "A ten-second holiday spot built on one idea — the gift arrives with the child's name already lit.",
+  "film": "assets/video/name-in-lights.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Note",
+    "head": "The name is the whole pitch",
+    "paras": [
+     "Ten seconds, one room, no voiceover. A child's hands on a black box, a ribbon pulled, and then the name in neon on the lid — the personalisation is the punchline, so nothing is allowed to explain it first.",
+     "The camera stays at child height for the whole spot. That single choice is why the room reads as a real living room rather than a set dressed for Christmas."
+    ]
+   }
+  ],
+  "quote": "Show the name before the paper comes off.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "00:10"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-name-in-lights.jpg"
+ },
+ {
+  "slug": "scentor-aura",
+  "no": "15",
+  "title": "Scentor Aura",
+  "category": "Beauty",
+  "year": "2026",
+  "runtime": "02:00",
+  "client": "Scentor Aura — concept",
+  "status": "Concept",
+  "role": "Direction, edit",
+  "still": "p15",
+  "depth": "light",
+  "format": "9:16",
+  "card": "Two minutes of street testing — strangers, one jar, no script.",
+  "brief": "A long-form street concept for a skincare launch: hand the product to people on a sidewalk and keep the camera running.",
+  "summary": "Two minutes of street testing for a skincare launch — daylight, strangers, and reactions left whole instead of cut to a script.",
+  "film": "assets/video/scentor-aura.mp4",
+  "preview": true,
+  "vimeo": null,
+  "sections": [
+   {
+    "label": "01 — Format",
+    "head": "Two minutes, unscripted",
+    "paras": [
+     "Most beauty films are built to survive a six-second view. This one does the opposite: it stays on the conversation long enough for the scepticism to show, then lets the product answer it.",
+     "The only structure is the meeting — one person with the jar, one passer-by, and whatever happens between them. Nothing is cut back to a studio, because the sidewalk is the proof."
+    ]
+   },
+   {
+    "label": "02 — Direction",
+    "head": "Daylight, no set, no crew",
+    "paras": [
+     "Shot at shoulder height in summer light, with the shopfronts and trees left in frame so the piece reads as a real street rather than a backdrop. The camera moves only when the conversation does.",
+     "The product is never presented. It sits in a hand, gets passed over, and is opened on camera — which is a harder test than any close-up."
+    ]
+   }
+  ],
+  "quote": "If the product needs a script, it is not ready for the street.",
+  "stills": [],
+  "credits": [
+   {
+    "role": "Client",
+    "value": "Scentor Aura — concept"
+   },
+   {
+    "role": "Status",
+    "value": "Concept, not commissioned"
+   },
+   {
+    "role": "Direction",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Edit",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Sound",
+    "value": "Eluwade Tunmise"
+   },
+   {
+    "role": "Grade",
+    "value": "Studio LUT"
+   },
+   {
+    "role": "Runtime",
+    "value": "02:00"
+   },
+   {
+    "role": "Format",
+    "value": "9:16 vertical"
+   }
+  ],
+  "poster": "v-scentor-aura.jpg"
  }
 ]
