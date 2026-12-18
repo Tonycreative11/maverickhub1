@@ -609,6 +609,49 @@ def project_page(p: dict) -> str:
     return doc
 
 
+FOUNDER_FILMS = [
+    ("f-four-looks", "Four Looks", "Higgsfield", "00:10", "tall", "Four Looks — founder film, four outfits on a white backdrop"),
+    ("f-paper-flight", "Paper Flight", "Kling", "00:11", "tall", "Paper Flight — founder film, a pencil drawing becomes a paper plane over the city"),
+    ("f-hub-christmas", "Hub Christmas", "Higgsfield", "00:05", "tall", "Hub Christmas — founder film, a short Christmas greeting by the tree"),
+    ("f-garage-dreams", "Garage Dreams", "Higgsfield", "00:08", "wide", "Garage Dreams — founder film, an animated short with a boy and a car"),
+    ("f-christmas-card", "Christmas Card", "Higgsfield", "00:08", "tall", "Christmas Card — founder film, a claymation gingerbread Christmas card"),
+    ("f-new-year-card", "New Year Card", "Higgsfield", "00:08", "tall", "New Year Card — founder film, an illustrated New Year card with fireworks"),
+    ("f-before-the-ramen", "Before the Ramen", "Higgsfield", "00:08", "wide", "Before the Ramen — founder film, a night desk, a map and a roller door"),
+    ("f-magic-brush", "Magic Brush", "Higgsfield", "00:08", "four-three", "Magic Brush — founder film, an illustrated boy and a paintbrush"),
+]
+
+
+def founder_films() -> str:
+    items = []
+    for slug, title, tool, length, shape, alt in FOUNDER_FILMS:
+        items.append(
+            f"""    <figure class="short short--{shape}" data-reveal>
+      <div class="short__media">
+        <video class="short__vid" muted loop playsinline preload="none" poster="assets/img/{slug}.jpg" data-src="assets/video/{slug}.mp4" aria-label="{e(alt)}"></video>
+      </div>
+      <figcaption><b>{e(title)}</b><span>{e(tool)} · {e(length)}</span></figcaption>
+    </figure>"""
+        )
+    items.append(
+        """    <aside class="short__note" data-reveal>
+      <p class="kicker">Not client work</p>
+      <p>Personal AI films by the founder, made with Kling and Higgsfield between jobs — faces, motion, titles and lip-sync tests that feed the client work later.</p>
+    </aside>"""
+    )
+    return f"""<section class="act wrap" aria-label="Founder films">
+  <div class="act__head">
+    <p class="kicker">Made in-house — 08 founder films</p>
+    <p class="count">Kling and Higgsfield · silent loops</p>
+  </div>
+  <div class="shorts">
+{chr(10).join(items)}
+  </div>
+  <p class="kicker rail__note">Full cuts with sound live in the studio archive.</p>
+</section>
+
+"""
+
+
 def about() -> str:
     doc = (
         head(
@@ -677,7 +720,7 @@ def about() -> str:
   </div>
 </section>
 
-<section class="close" aria-label="Start a project">
+{founder_films()}<section class="close" aria-label="Start a project">
   <div class="wrap close__inner">
     <h2>Tell me what<br>the film has <em>to do.</em></h2>
     <a class="btn" href="contact.html">Start a project <span aria-hidden="true">→</span></a>

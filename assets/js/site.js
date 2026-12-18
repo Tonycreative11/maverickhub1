@@ -13,6 +13,31 @@
     for (var a = 0; a < ambient.length; a++) ambient[a].parentNode.removeChild(ambient[a]);
   }
 
+  /* ---------- founder film tiles: load and play only while in view ---------- */
+  var shortVids = document.querySelectorAll('video.short__vid');
+  if (shortVids.length && !reduce && 'IntersectionObserver' in window) {
+    var playShort = function (v) {
+      if (!v.getAttribute('src')) {
+        v.src = v.getAttribute('data-src');
+        v.load();
+      }
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    var sio = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) playShort(en.target);
+          else if (en.target.getAttribute('src')) en.target.pause();
+        });
+      },
+      { rootMargin: '200px 0px', threshold: 0.15 }
+    );
+    Array.prototype.forEach.call(shortVids, function (v) {
+      sio.observe(v);
+    });
+  }
+
   /* ---------- header state ---------- */
   var head = document.getElementById('head');
   if (head) {

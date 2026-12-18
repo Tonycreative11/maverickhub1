@@ -69,6 +69,22 @@ portrait on the home studio block and on About. The still (`portrait.jpg`) shows
 then the video covers it. Under reduced motion the video is hidden and removed by
 `site.js`.
 
+**Founder films (About page):** eight silent tiles under `assets/video/f-*.mp4`,
+with posters `assets/img/f-*.jpg`. They load and play only while on screen; under
+reduced motion or with no JS the poster shows. Full cuts with sound stay in
+`../ALL ASSETS/`.
+
+| File | Source | Trim | Size |
+| --- | --- | --- | --- |
+| `f-four-looks.mp4` | `Tunmise_Four_Looks.mp4` | 0–10 s | 540×960 |
+| `f-paper-flight.mp4` | `Kling_Paper_Flight.mp4` | 0–11 s | 544×960 |
+| `f-hub-christmas.mp4` | `Maverick_Hub_Christmas.mp4` | full (5 s) | 540×960 |
+| `f-christmas-card.mp4` | `Christmas_Card.mp4` | 10–17.5 s | 540×960 |
+| `f-new-year-card.mp4` | `New_Year_Card.mp4` | 0.5–8 s | 540×960 |
+| `f-garage-dreams.mp4` | `Garage_Dreams.mp4` | 16.5–24.5 s | 960×540 |
+| `f-before-the-ramen.mp4` | `Before_the_Ramen.mp4` | 17–25 s | 960×540 |
+| `f-magic-brush.mp4` | `Magic_Brush.mp4` | 3–11 s | 800×600 |
+
 ## 3. Stills
 
 All are 2000 × 1125 JPEG except the vertical posters (`v-<slug>.jpg`, 9:16),

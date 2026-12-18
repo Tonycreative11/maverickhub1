@@ -63,8 +63,8 @@ maverickhub/
 │   ├── css/main.css           design system + components
 │   ├── js/site.js             header, reveals, manifesto, rail, filters, loops, form
 │   ├── fonts/                 Instrument Serif, Geist, Geist Mono (self-hosted woff2)
-│   ├── img/                   hero, portrait, p01–p26, s01–s09, v-* posters, grain, favicon
-│   └── video/                 26 films + 26 hover loops
+│   ├── img/                   hero, portrait, p01–p26, s01–s09, v-* posters, f-* founder posters, grain, favicon
+│   └── video/                 26 films + 26 hover loops + studio-reveal-loop + 8 founder films
 ├── ASSETS.md                  every slot, every spec, how to replace
 └── README.md
 ```
@@ -86,6 +86,7 @@ maverickhub/
 - Stills are sized and lazy-loaded; the hero is `fetchpriority="high"`.
 - Films are `preload="metadata"` — the browser fetches enough to show a frame, not the file.
 - Hover loops are desktop/fine-pointer only, skipped for reduced motion and Save-Data.
+- Founder film tiles on About load and play only while in view; reduced motion sees the poster.
 - No analytics, no cookies, no third-party requests.
 
 ## The project brief form
