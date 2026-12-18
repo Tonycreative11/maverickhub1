@@ -63,6 +63,12 @@ longer — worth it only if you are re-encoding by hand.
 CRF 28. These play on the Work index when a card is hovered, desktop only, and never
 under reduced motion or Save-Data. If a loop is missing the card simply shows its still.
 
+**Founder ambient loop:** `assets/video/studio-reveal-loop.mp4` — 20 seconds (10 s forward,
+10 s reverse for a smooth loop), silent, 880×1100, no audio. It plays behind the
+portrait on the home studio block and on About. The still (`portrait.jpg`) shows first,
+then the video covers it. Under reduced motion the video is hidden and removed by
+`site.js`.
+
 ## 3. Stills
 
 All are 2000 × 1125 JPEG except the vertical posters (`v-<slug>.jpg`, 9:16),

@@ -342,6 +342,9 @@ def home() -> str:
   <div class="studio" data-reveal>
     <div class="studio__img">
       <img src="assets/img/portrait.jpg" alt="{e(SITE['founder'])}, founder and director" loading="lazy" width="1100" height="1375">
+      <video class="ambient" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+        <source src="assets/video/studio-reveal-loop.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="studio__body">
       <p class="kicker">The studio</p>
@@ -627,6 +630,9 @@ def about() -> str:
   <div class="about-grid">
     <div class="about-grid__img" data-reveal>
       <img src="assets/img/portrait.jpg" alt="{e(SITE['founder'])}, founder and director" loading="lazy" width="1100" height="1375">
+      <video class="ambient" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+        <source src="assets/video/studio-reveal-loop.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="about-grid__body" data-reveal>
       <p class="kicker">The founder</p>

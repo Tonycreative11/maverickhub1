@@ -7,6 +7,12 @@
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- ambient founder loop (studio block, about portrait) ---------- */
+  if (reduce) {
+    var ambient = document.querySelectorAll('video.ambient');
+    for (var a = 0; a < ambient.length; a++) ambient[a].parentNode.removeChild(ambient[a]);
+  }
+
   /* ---------- header state ---------- */
   var head = document.getElementById('head');
   if (head) {
